@@ -1,133 +1,228 @@
-<div align="center"><img src="assets/ollo.svg" width="105" alt="Ollo"/>T3<span style="color:#F58220">.</span>
+<div align="center">
 
-TIC TAC TOE, BUT MAKE IT COZY.
+<br>
 
-A little game with a little personality.
+<img src="docs/ollo.svg" alt="Ollo, the friendly orange octopus mascot of T3 Tic Tac Toe" width="120">
 
-A modern Tic Tac Toe experience featuring Ollo, your clever little octopus companion.
+# T3 · Tic Tac Toe
 
-<br/><a href="https://t3-tictactoe.vercel.app">
-<img src="https://img.shields.io/badge/PLAY_NOW-F58220?style=for-the-badge&labelColor=191C21" alt="Play T3"/>
-</a><br/><br/>
+### A cozy, dark-mode Tic Tac Toe website with a clever little octopus named Ollo 🐙
 
-"HTML5"   "CSS3"   "JAVASCRIPT"   "VERCEL"
+Play against Ollo, pass the phone to a friend, and watch your coins grow.<br>
+No download, no sign-up. Just open the link and play in your browser.
 
-</div>---
+<br>
 
-<div align="center">THE WORLD OF T3
+[![Play in your browser](https://img.shields.io/badge/▶_Play_in_your_browser-f58220?style=for-the-badge&logoColor=white)](https://your-tictactoe.vercel.app)
+&nbsp;
+![Vanilla JS](https://img.shields.io/badge/Vanilla_JavaScript-191c21?style=for-the-badge&logo=javascript&logoColor=f58220)
+&nbsp;
+![Deployed on Vercel](https://img.shields.io/badge/Deployed_on-Vercel-191c21?style=for-the-badge&logo=vercel&logoColor=white)
+&nbsp;
+![No dependencies](https://img.shields.io/badge/Dependencies-0-191c21?style=for-the-badge&labelColor=191c21&color=80b89a)
 
-Simple to play. Hard to put down.
+<br>
 
-</div>01 / Meet Ollo
+<a href="https://your-tictactoe.vercel.app">
+  <img src="docs/preview.svg" alt="Animated preview of the T3 Tic Tac Toe website: Ollo the octopus plays a round and the player wins three in a row" width="760">
+</a>
 
-<div align="center"><img src="assets/ollo.svg" width="145" alt="Ollo the octopus"/>Meet Ollo.
+<sub>↑ A live peek at a round. Click it to play for real.</sub>
 
-Your tiny opponent with a big brain.
+<br>
 
-</div>Ollo is the little octopus who brings T3 to life. It thinks, plays, celebrates and reacts to every game.
-
-Choose your difficulty and see if you can beat it.
-
-Level| Experience
-Drifting| Relaxed gameplay with random moves.
-Sharp| Smarter moves, blocks and winning strategies.
-Unbeatable| Perfect play powered by Minimax AI.
-
----
-
-02 / Game Modes
-
-<div align="center">THREE WAYS TO PLAY
-
-</div>MODE| DESCRIPTION
-Play Ollo| Challenge the AI offline.
-Play Online| Find a random opponent or create a private room.
-Pass & Play| Two players, one screen.
-
-<sub>Online multiplayer requires a compatible realtime hosting service.</sub>
+</div>
 
 ---
 
-03 / Features
+## ✨ What is T3?
 
-| FEATURE| DESCRIPTION
-◉| Coins & Rewards| Earn coins through gameplay.
-♛| Rank System| Progress from Rookie to Champion.
-▤| Statistics| Track your wins, losses and win rate.
-◈| Theme Switcher| Three beautiful colour themes.
-♪| Sound Effects| Interactive Web Audio sounds.
-☾| Calm Mode| Enjoy a quieter experience.
-↻| Auto Save| Keep your progress in your browser.
-▣| Responsive Design| Optimized for mobile and desktop.
+**T3** is a modern take on the classic **Tic Tac Toe** (also known as *noughts and crosses*). It is a free, lightweight **website** you play right in your browser, so there is no install, no sign-up, and it loads fast on mobile and desktop.
 
----
+I wanted a website that feels polished and alive: soft dark colors, smooth little animations, tiny sound effects, and a friendly mascot who actually talks to you while you play. That is how **Ollo the octopus** was born.
 
-04 / Colour Themes
+If you have five spare minutes, T3 is for you. 🧡
 
-<div align="center">Choose a mood. Make it yours.
+<div align="center">
 
-</div>THEME| COLOUR PALETTE
-EMBER| "#F58220" "#191C21" "#F1EEE8"
-OCEAN| "#55C7E8" "#101E2B" "#C5E8F4"
-SAKURA| "#F18AB7" "#291C27" "#F8D7E6"
+<img src="docs/screenshot.png" alt="T3 Tic Tac Toe home screen showing Play Ollo, Play online and Pass and play modes in a dark orange theme" width="260">
+
+<sub>The home screen on a phone</sub>
+
+</div>
 
 ---
 
-05 / Preview
+## 🐙 Meet Ollo
 
-<div align="center"><img src="preview.png" width="340" alt="T3 game interface"/><sub>The T3 experience — powered by Ollo.</sub>
+<table>
+<tr>
+<td width="140" align="center"><img src="docs/ollo.svg" alt="Ollo the octopus" width="120"></td>
+<td>
 
-</div>---
+**Ollo** is your opponent and your cheerleader. Ollo blinks, bobs along, and reacts to every move with little lines like *"Hmm, thinking…"* or *"Your move."* When you win, Ollo gives you a big smile (and some coins).
 
-06 / Built With
+Pick how Ollo plays, from a dreamy beginner to a calm, perfect strategist. The skill levels are right below.
 
-<div align="center">TECHNOLOGY| PURPOSE
-HTML5| Game structure
-CSS3| Styling and animations
-Vanilla JavaScript| Game logic and AI
-SVG| Ollo and game icons
-Web Audio API| Sound effects
-Local Storage| Saved progress
-Vercel| Deployment
-
-</div>---
-
-07 / Get Started
-
-Run T3 locally in a few simple steps.
-
-git clone https://github.com/MIAOXII/T3.git
-
-cd T3
-
-Open "index.html" in your browser.
-
-No dependencies. No build tools. Just play.
+</td>
+</tr>
+</table>
 
 ---
 
-08 / Contributions
+## 🎮 Game Modes
 
-Have an idea for T3?
+| Mode | What it is | Best for |
+|---|---|---|
+| 🐙 **Play Ollo** | Offline Tic Tac Toe against the computer, with three skill levels | Solo practice, earning coins |
+| 🌐 **Play online** | Quick match or a private room with a 4-character code | Playing a friend from afar |
+| 👥 **Pass and play** | Two players, one screen, custom names | Sitting together on the sofa |
 
-New themes, gameplay improvements and creative features are always welcome.
+### Meet Ollo's skill levels
 
-Feel free to open an issue or submit a pull request.
+| Level | Personality | How it plays |
+|---|---|---|
+| **Drifting** | Relaxed and a bit dreamy | Picks squares at random |
+| **Sharp** | Smart, but still human | Wins and blocks when it can, likes the center and corners, and makes the occasional slip |
+| **Unbeatable** | Perfectly calm, never loses | Uses the [minimax algorithm](https://en.wikipedia.org/wiki/Minimax) to look at every possible future. The best you can get is a draw |
 
 ---
 
-<div align="center"><img src="assets/ollo.svg" width="85" alt="Ollo"/>THANKS FOR PLAYING.
+## 🪙 Coins, Ranks & Leaderboard
 
-Enjoyed T3? Leave a star on GitHub.
+Every finished round earns you something.
 
-<br/><a href="https://github.com/MIAOXII/T3">
-<img src="https://img.shields.io/badge/GIVE_A_STAR-F58220?style=for-the-badge&labelColor=191C21" alt="Star T3"/>
-</a><br/><br/>
+| Result | vs Ollo | Online |
+|---|---|---|
+| Win | **+10** coins | **+15** coins |
+| Draw | **+3** coins | **+5** coins |
 
-T3 <span style="color:#F58220">·</span> MADE WITH CARE BY MIAOXII
+Your wins level you up through five ranks:
 
-"PORTFOLIO" (https://miaoxii.vercel.app)   ·   "GITHUB" (https://github.com/MIAOXII)   ·   "PLAY" (https://t3-tictactoe.vercel.app)
+`Rookie` → `Regular` → `Challenger` → `Expert` → `Champion`
 
-<sub>© 2026 MIAOXII</sub>
+Your record (played, won, lost, drawn, win rate) and your coins are saved on your own device, so they are still there next time you visit.
+
+---
+
+## 🎨 Three Themes
+
+Pick the mood that suits you from the leaderboard sheet.
+
+| Theme | Vibe |
+|---|---|
+| 🔥 **Ember** | Warm orange on charcoal (the default) |
+| 🌊 **Ocean** | Cool aqua on deep navy |
+| 🌸 **Sakura** | Soft pink on dusky plum |
+
+---
+
+## 🌿 Made to Be Comfortable
+
+- **Mobile first.** Works in any modern browser. Big tap targets, safe-area support for notched phones, and a layout that fits small screens.
+- **Sound effects** you can switch off at any time.
+- **Calm mode** that turns off all motion. T3 also respects your device's *reduced motion* setting.
+- **Accessible controls.** Keyboard focus styles, labelled squares, and proper switch and button roles.
+- **Private by design.** No accounts, no tracking, no ads. Your progress stays in your browser.
+
+---
+
+## 🚀 Run It Yourself
+
+T3 is one HTML file, so there is nothing to install.
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/your-username/your-repo.git
+cd your-repo
+
+# 2. Open it
+open index.html          # macOS
+# start index.html       # Windows
+# xdg-open index.html    # Linux
+```
+
+Prefer to run it on a local web server?
+
+```bash
+npx serve .
+```
+
+### Deploy to Vercel in a minute
+
+1. Push the project to GitHub.
+2. Import the repo on [vercel.com](https://vercel.com/new).
+3. Click **Deploy**. That is it. 🎉
+
+---
+
+## 🌐 About Online Play
+
+Online matches (quick match and private rooms) use a real-time room feature that only exists on certain hosting environments. Where it is not available, for example on a regular public link, the card simply shows **"Unavailable here"**, and **Play Ollo** and **Pass and play** keep working perfectly.
+
+---
+
+## 🧠 Under the Hood
+
+| Piece | How it works |
+|---|---|
+| **Structure** | One self-contained `index.html` with inline CSS and JavaScript |
+| **Computer player** | Minimax search for Unbeatable, simple heuristics for Sharp, random moves for Drifting |
+| **Visuals** | Hand-drawn inline SVG for Ollo, X and O, with CSS variables powering the themes |
+| **Sound** | Tiny synthesized tones using the Web Audio API, so no audio files are needed |
+| **Storage** | `localStorage` for stats, coins, theme and settings |
+
+---
+
+## 🗂 Project Structure
+
+```text
+.
+├── index.html        # the whole game
+├── docs/
+│   ├── preview.svg       # animated gameplay preview
+│   ├── ollo.svg          # animated mascot
+│   └── screenshot.png
+└── README.md
+```
+
+---
+
+## 💡 Ideas for Later
+
+- [ ] More Ollo outfits to buy with coins
+- [ ] A bigger board mode (4×4)
+- [ ] Daily challenges
+- [ ] Shareable links for your win streak
+
+Have an idea? Open an issue. I would love to hear it. 💌
+
+---
+
+## 🤝 Contributing
+
+Contributions, bug reports and kind suggestions are always welcome.
+
+1. Fork the project
+2. Create a branch: `git checkout -b feature/cute-idea`
+3. Commit your changes: `git commit -m "Add cute idea"`
+4. Push: `git push origin feature/cute-idea`
+5. Open a pull request
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE). Use it, learn from it, make it your own.
+
+---
+
+<div align="center">
+
+Made with 🧡 and a lot of octopus puns.
+
+**If T3 made you smile, a ⭐ on the repo would make my day.**
+
+<sub>Tags: tic tac toe website · play tic tac toe online free · noughts and crosses · play vs computer · minimax · unbeatable AI · pass and play · free online game · browser game · website · mobile friendly · vanilla javascript · single file game · dark mode</sub>
 
 </div>
