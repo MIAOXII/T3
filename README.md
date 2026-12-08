@@ -41,7 +41,7 @@ No download, no sign-up. Just open the link and play in your browser.
 
 I wanted a website that feels polished and alive: soft dark colors, smooth little animations, tiny sound effects, and a friendly mascot who actually talks to you while you play. That is how **Ollo the octopus** was born.
 
-If you have five spare minutes, T3 is for you. 🧡
+Ready for a quick game? Meet Ollo and see how many rounds you can win! 🐙🧡
 
 <div align="center">
 
