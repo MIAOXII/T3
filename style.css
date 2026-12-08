@@ -194,3 +194,15 @@ body[data-theme="sakura"]{--bg:#291c27;--surface:#3a2938;--cell:#50394d;--cell-h
 .theme-dots{display:flex;gap:4px}.theme-dots i{width:13px;height:13px;border-radius:50%;display:block}
 .theme-choice:focus-visible{outline:3px solid var(--star);outline-offset:2px}
 @media(max-width:360px){.mode{grid-template-columns:58px minmax(0,1fr) auto;gap:10px}.mode .art{width:58px;height:58px}.who{padding:8px 7px;gap:7px}.who .m{width:22px;height:22px}}
+
+/* ---------- 4) SEO content (home) ---------- */
+.tagline{margin:-6px 0 0;text-align:center;color:var(--muted);font-size:13px}
+.about{display:flex;flex-direction:column;gap:12px;margin-top:18px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.about h2{font-size:18px;color:var(--ink);margin-top:8px}.about strong,.about b{color:var(--ink)}
+.about p,.about ul{margin:0}.about ul{padding-left:18px}.about a{color:var(--star);font-weight:700}
+.about img{display:block;height:auto;border-radius:16px;border:1px solid var(--line)}
+.about .mascot{width:120px;border:0;align-self:center}
+.about figure{margin:0}.about figcaption{text-align:center;font-size:12px;margin-top:6px}
+.about .wide{max-width:260px;align-self:center}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.faq{display:flex;flex-direction:column;gap:8px}.faq details{background:var(--surface);border-radius:14px;padding:10px 14px}.faq summary{color:var(--ink);font-size:14px}.faq p{margin:8px 0 0}
